@@ -1,0 +1,1270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bold Email Signatures — Preview</title>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      background: #080808;
+      color: #fff;
+      min-height: 100vh;
+    }
+
+    /* ── Header ── */
+    .header {
+      padding: 52px 48px 36px;
+      border-bottom: 1px solid #181818;
+    }
+    .header-eyebrow {
+      font-size: 10px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: #444;
+      margin-bottom: 12px;
+    }
+    .header h1 {
+      font-size: 40px;
+      font-weight: 700;
+      letter-spacing: -1.5px;
+      color: #fff;
+      line-height: 1;
+    }
+    .header-sub {
+      margin-top: 10px;
+      font-size: 13px;
+      color: #444;
+      line-height: 1.5;
+    }
+    .header-sub strong { color: #888; font-weight: 500; }
+
+    /* ── Toolbar ── */
+    .toolbar {
+      padding: 16px 48px;
+      border-bottom: 1px solid #121212;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      position: sticky;
+      top: 0;
+      background: rgba(8,8,8,0.96);
+      backdrop-filter: blur(16px);
+      z-index: 20;
+    }
+    .toolbar-count {
+      font-size: 11px;
+      color: #333;
+      white-space: nowrap;
+    }
+    .toolbar-count strong { color: #777; }
+    .search-box {
+      background: #111;
+      border: 1px solid #1e1e1e;
+      border-radius: 8px;
+      padding: 9px 16px;
+      font-size: 12px;
+      color: #ccc;
+      width: 240px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .search-box::placeholder { color: #333; }
+    .search-box:focus { border-color: #444; }
+    .folder-tag {
+      font-size: 10px;
+      color: #444;
+      border: 1px solid #1e1e1e;
+      border-radius: 4px;
+      padding: 4px 10px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-left: auto;
+    }
+
+    /* ── Grid ── */
+    .grid {
+      padding: 40px 48px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+      gap: 32px;
+    }
+
+    /* ── Card ── */
+    .card {
+      background: #0e0e0e;
+      border: 1px solid #181818;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: border-color 0.25s, transform 0.2s;
+    }
+    .card:hover {
+      border-color: #333;
+      transform: translateY(-2px);
+    }
+    .card.hidden { display: none; }
+
+    .card-meta {
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 1px solid #141414;
+    }
+    .card-id {
+      font-size: 9px;
+      font-weight: 700;
+      color: #2e2e2e;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+    .card-name {
+      font-size: 11px;
+      color: #555;
+      font-weight: 500;
+    }
+
+    /* ── Body: white bg, signature shrinks to natural width ── */
+    .card-body {
+      background: #fff;
+      padding: 28px 28px;
+    }
+    /* This is the key — the wrapper only takes up as much space as the content */
+    .sig-wrap {
+      display: inline-block;
+    }
+
+    /* ── Footer ── */
+    .footer {
+      padding: 28px 48px;
+      border-top: 1px solid #101010;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11px;
+      color: #2a2a2a;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <p class="header-eyebrow">Email Signature Maker</p>
+    <h1>Bold Layouts</h1>
+    <p class="header-sub">
+      <strong>20 designs</strong> &nbsp;·&nbsp;
+      With social media logos &nbsp;·&nbsp;
+      Profile photos &nbsp;·&nbsp;
+      Table-based · Inline CSS · Email-safe
+    </p>
+  </header>
+
+  <div class="toolbar">
+    <span class="toolbar-count"><strong>20</strong>&nbsp;layouts</span>
+    <input class="search-box" type="text" placeholder="Search layout name or ID…" oninput="filterCards(this.value)">
+    <span class="folder-tag">layouts / bold</span>
+  </div>
+
+  <main class="grid" id="grid">
+    
+<div class="card" data-name="classic pro b01">
+  <div class="card-meta">
+    <span class="card-id">B01</span>
+    <span class="card-name">Classic Pro</span>
+  </div>
+  <div class="card-body">
+    <div class="sig-wrap">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;">
+  <tr>
+    <td valign="middle" style="padding:0 18px 0 0;border-right:2px solid #111;">
+      <img src="../../public/default-profile/male-default.png" width="72" height="72" style="display:block;border-radius:6px;" alt="Photo">
+    </td>
+    <td valign="middle" style="padding:0 0 0 18px;">
+      <div style="font-size:18px;font-weight:700;color:#111;line-height:1.2;">Alexandra Johnson</div>
+      <div style="font-size:11px;color:#888;margin:3px 0 10px;text-transform:uppercase;letter-spacing:0.5px;">Senior Product Designer · Nexus Studio Co.</div>
+      <div style="margin-bottom:8px;">
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+  <tr>
+    <td style="padding-right:10px;">
+      <a href="https://linkedin.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/linkedin/linkedin-dark.png" width="15" height="15" style="display:block;" alt="LinkedIn">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://x.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/x/x-dark.png" width="15" height="15" style="display:block;" alt="X">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://github.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/discord/discord-dark.png" width="15" height="15" style="display:block;" alt="Discord">
+      </a>
+    </td>
+    <td>
+      <a href="https://instagram.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/instagram/instagram-dark.png" width="15" height="15" style="display:block;" alt="Instagram">
+      </a>
+    </td>
+  </tr>
+</table></div>
+      <div style="font-size:11px;color:#555;line-height:18px;">alex@nexusstudio.com<br>+1 (555) 234-5678</div>
+    </td>
+  </tr>
+</table>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-name="dark side socials b02">
+  <div class="card-meta">
+    <span class="card-id">B02</span>
+    <span class="card-name">Dark Side Socials</span>
+  </div>
+  <div class="card-body">
+    <div class="sig-wrap">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;">
+  <tr>
+    <td valign="middle" style="background:#111;padding:16px 12px;border-radius:6px 0 0 6px;">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+  <tr><td style="padding-bottom:10px;">
+    <a href="https://linkedin.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/linkedin/linkedin-light.png" width="15" height="15" style="display:block;" alt="LinkedIn">
+    </a>
+  </td></tr>
+  <tr><td style="padding-bottom:10px;">
+    <a href="https://x.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/x/x-light.png" width="15" height="15" style="display:block;" alt="X">
+    </a>
+  </td></tr>
+  <tr><td style="padding-bottom:10px;">
+    <a href="https://instagram.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/instagram/instagram-light.png" width="15" height="15" style="display:block;" alt="Instagram">
+    </a>
+  </td></tr>
+  <tr><td>
+    <a href="https://discord.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/discord/discord-light.png" width="15" height="15" style="display:block;" alt="Discord">
+    </a>
+  </td></tr>
+</table>
+    </td>
+    <td valign="middle" style="padding:14px 20px;border:1px solid #e8e8e8;border-left:none;border-radius:0 6px 6px 0;">
+      <div style="font-size:18px;font-weight:700;color:#111;">Alexandra Johnson</div>
+      <div style="font-size:11px;color:#888;margin:3px 0 10px;">Senior Product Designer<br><span style="font-weight:700;color:#111;">Nexus Studio Co.</span></div>
+      <div style="font-size:11px;color:#555;line-height:19px;">alex@nexusstudio.com<br>+1 (555) 234-5678 · nexusstudio.com</div>
+    </td>
+  </tr>
+</table>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-name="photo centered + socials strip b03">
+  <div class="card-meta">
+    <span class="card-id">B03</span>
+    <span class="card-name">Photo Centered + Socials Strip</span>
+  </div>
+  <div class="card-body">
+    <div class="sig-wrap">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;">
+  <tr>
+    <td valign="middle" style="padding-right:16px;">
+      <img src="../../public/default-profile/female-default.png" width="68" height="68" style="display:block;border-radius:50%;border:2px solid #111;" alt="Photo">
+    </td>
+    <td valign="middle" style="padding-left:0;">
+      <div style="font-size:17px;font-weight:700;color:#111;">Alexandra Johnson</div>
+      <div style="font-size:11px;color:#888;margin:2px 0 8px;">Senior Product Designer · Nexus Studio Co.</div>
+      <div style="font-size:11px;color:#555;margin-bottom:10px;line-height:18px;">alex@nexusstudio.com &nbsp;|&nbsp; +1 (555) 234-5678</div>
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+  <tr>
+    <td style="padding-right:10px;">
+      <a href="https://linkedin.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/linkedin/linkedin-dark.png" width="16" height="16" style="display:block;" alt="LinkedIn">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://x.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/x/x-dark.png" width="16" height="16" style="display:block;" alt="X">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://github.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/discord/discord-dark.png" width="16" height="16" style="display:block;" alt="Discord">
+      </a>
+    </td>
+    <td>
+      <a href="https://instagram.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/instagram/instagram-dark.png" width="16" height="16" style="display:block;" alt="Instagram">
+      </a>
+    </td>
+  </tr>
+</table>
+    </td>
+  </tr>
+</table>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-name="black header + photo b04">
+  <div class="card-meta">
+    <span class="card-id">B04</span>
+    <span class="card-name">Black Header + Photo</span>
+  </div>
+  <div class="card-body">
+    <div class="sig-wrap">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;max-width:520px;width:520px;">
+  <tr>
+    <td style="background:#111;padding:14px 18px;border-radius:6px 6px 0 0;">
+      <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;width:100%;">
+        <tr>
+          <td valign="middle">
+            <img src="../../public/default-profile/male-default.png" width="48" height="48" style="display:block;border-radius:50%;border:2px solid #444;display:inline-block;vertical-align:middle;" alt="Photo">
+            <span style="vertical-align:middle;margin-left:12px;font-size:16px;font-weight:700;color:#fff;">Alexandra Johnson</span>
+          </td>
+          <td align="right" valign="middle">
+            
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+  <tr>
+    <td style="padding-right:10px;">
+      <a href="https://linkedin.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/linkedin/linkedin-light.png" width="15" height="15" style="display:block;" alt="LinkedIn">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://x.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/x/x-light.png" width="15" height="15" style="display:block;" alt="X">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://github.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/discord/discord-light.png" width="15" height="15" style="display:block;" alt="Discord">
+      </a>
+    </td>
+    <td>
+      <a href="https://instagram.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/instagram/instagram-light.png" width="15" height="15" style="display:block;" alt="Instagram">
+      </a>
+    </td>
+  </tr>
+</table>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td style="padding:12px 18px;border:1px solid #e8e8e8;border-top:none;border-radius:0 0 6px 6px;">
+      <div style="font-size:11px;color:#888;margin-bottom:6px;">Senior Product Designer · Nexus Studio Co.</div>
+      <div style="font-size:11px;color:#555;">alex@nexusstudio.com &nbsp;·&nbsp; +1 (555) 234-5678 &nbsp;·&nbsp; nexusstudio.com</div>
+    </td>
+  </tr>
+</table>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-name="photo · info · socials b05">
+  <div class="card-meta">
+    <span class="card-id">B05</span>
+    <span class="card-name">Photo · Info · Socials</span>
+  </div>
+  <div class="card-body">
+    <div class="sig-wrap">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;">
+  <tr>
+    <td valign="middle" style="padding-right:16px;border-right:1px solid #e0e0e0;">
+      <img src="../../public/default-profile/female-default.png" width="64" height="64" style="display:block;border-radius:50%;" alt="Photo">
+    </td>
+    <td valign="middle" style="padding:0 20px;border-right:1px solid #e0e0e0;">
+      <div style="font-size:16px;font-weight:700;color:#111;">Alexandra Johnson</div>
+      <div style="font-size:10px;text-transform:uppercase;letter-spacing:1px;color:#aaa;margin:3px 0 10px;">Senior Product Designer</div>
+      <div style="font-size:11px;color:#555;line-height:19px;">Nexus Studio Co.<br>alex@nexusstudio.com<br>+1 (555) 234-5678</div>
+    </td>
+    <td valign="middle" style="padding-left:20px;">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+  <tr><td style="padding-bottom:10px;">
+    <a href="https://linkedin.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/linkedin/linkedin-dark.png" width="17" height="17" style="display:block;" alt="LinkedIn">
+    </a>
+  </td></tr>
+  <tr><td style="padding-bottom:10px;">
+    <a href="https://x.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/x/x-dark.png" width="17" height="17" style="display:block;" alt="X">
+    </a>
+  </td></tr>
+  <tr><td style="padding-bottom:10px;">
+    <a href="https://instagram.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/instagram/instagram-dark.png" width="17" height="17" style="display:block;" alt="Instagram">
+    </a>
+  </td></tr>
+  <tr><td>
+    <a href="https://discord.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/discord/discord-dark.png" width="17" height="17" style="display:block;" alt="Discord">
+    </a>
+  </td></tr>
+</table>
+    </td>
+  </tr>
+</table>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-name="pill socials left b06">
+  <div class="card-meta">
+    <span class="card-id">B06</span>
+    <span class="card-name">Pill Socials Left</span>
+  </div>
+  <div class="card-body">
+    <div class="sig-wrap">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;">
+  <tr>
+    <td valign="middle" style="background:#111;padding:14px 10px;border-radius:30px;margin-right:0;">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+  <tr><td style="padding-bottom:10px;">
+    <a href="https://linkedin.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/linkedin/linkedin-light.png" width="16" height="16" style="display:block;" alt="LinkedIn">
+    </a>
+  </td></tr>
+  <tr><td style="padding-bottom:10px;">
+    <a href="https://x.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/x/x-light.png" width="16" height="16" style="display:block;" alt="X">
+    </a>
+  </td></tr>
+  <tr><td style="padding-bottom:10px;">
+    <a href="https://instagram.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/instagram/instagram-light.png" width="16" height="16" style="display:block;" alt="Instagram">
+    </a>
+  </td></tr>
+  <tr><td>
+    <a href="https://discord.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/discord/discord-light.png" width="16" height="16" style="display:block;" alt="Discord">
+    </a>
+  </td></tr>
+</table>
+    </td>
+    <td valign="middle" style="padding:0 0 0 18px;">
+      <div style="font-size:18px;font-weight:700;color:#111;">Alexandra Johnson</div>
+      <div style="font-size:11px;color:#999;margin:3px 0 10px;">Senior Product Designer · Nexus Studio Co.</div>
+      <div style="font-size:11px;color:#555;line-height:19px;">alex@nexusstudio.com<br>+1 (555) 234-5678<br>nexusstudio.com</div>
+    </td>
+  </tr>
+</table>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-name="full center stack b07">
+  <div class="card-meta">
+    <span class="card-id">B07</span>
+    <span class="card-name">Full Center Stack</span>
+  </div>
+  <div class="card-body">
+    <div class="sig-wrap">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;text-align:center;" align="center">
+  <tr>
+    <td align="center" style="padding-bottom:10px;">
+      <img src="../../public/default-profile/male-default.png" width="70" height="70" style="display:block;margin:auto;border-radius:50%;border:3px solid #111;" alt="Photo">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" style="padding-bottom:4px;">
+      <div style="font-size:18px;font-weight:700;color:#111;">Alexandra Johnson</div>
+      <div style="font-size:10px;color:#aaa;text-transform:uppercase;letter-spacing:1px;margin-top:3px;">Senior Product Designer · Nexus Studio Co.</div>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" style="padding:8px 0;">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+  <tr>
+    <td style="padding-right:10px;">
+      <a href="https://linkedin.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/linkedin/linkedin-dark.png" width="16" height="16" style="display:block;" alt="LinkedIn">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://x.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/x/x-dark.png" width="16" height="16" style="display:block;" alt="X">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://github.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/discord/discord-dark.png" width="16" height="16" style="display:block;" alt="Discord">
+      </a>
+    </td>
+    <td>
+      <a href="https://instagram.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/instagram/instagram-dark.png" width="16" height="16" style="display:block;" alt="Instagram">
+      </a>
+    </td>
+  </tr>
+</table>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" style="border-top:1px solid #eee;padding-top:8px;font-size:11px;color:#888;">
+      alex@nexusstudio.com &nbsp;·&nbsp; +1 (555) 234-5678
+    </td>
+  </tr>
+</table>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-name="name left · socials right b08">
+  <div class="card-meta">
+    <span class="card-id">B08</span>
+    <span class="card-name">Name Left · Socials Right</span>
+  </div>
+  <div class="card-body">
+    <div class="sig-wrap">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;">
+  <tr>
+    <td valign="top" style="border-right:2px solid #111;padding-right:20px;">
+      <div style="font-size:22px;font-weight:700;color:#111;letter-spacing:-0.5px;line-height:1.1;">Alexandra<br>Johnson</div>
+      <div style="font-size:10px;text-transform:uppercase;letter-spacing:1px;color:#bbb;margin:6px 0 12px;">Senior Product Designer</div>
+      <div style="font-size:11px;color:#555;line-height:19px;">alex@nexusstudio.com<br>+1 (555) 234-5678</div>
+    </td>
+    <td valign="middle" style="padding-left:20px;">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+  <tr><td style="padding-bottom:10px;">
+    <a href="https://linkedin.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/linkedin/linkedin-dark.png" width="18" height="18" style="display:block;" alt="LinkedIn">
+    </a>
+  </td></tr>
+  <tr><td style="padding-bottom:10px;">
+    <a href="https://x.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/x/x-dark.png" width="18" height="18" style="display:block;" alt="X">
+    </a>
+  </td></tr>
+  <tr><td style="padding-bottom:10px;">
+    <a href="https://instagram.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/instagram/instagram-dark.png" width="18" height="18" style="display:block;" alt="Instagram">
+    </a>
+  </td></tr>
+  <tr><td>
+    <a href="https://discord.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/discord/discord-dark.png" width="18" height="18" style="display:block;" alt="Discord">
+    </a>
+  </td></tr>
+</table>
+    </td>
+  </tr>
+</table>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-name="professional square b09">
+  <div class="card-meta">
+    <span class="card-id">B09</span>
+    <span class="card-name">Professional Square</span>
+  </div>
+  <div class="card-body">
+    <div class="sig-wrap">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;border:1px solid #e0e0e0;">
+  <tr>
+    <td valign="middle" style="padding:14px;border-right:1px solid #e0e0e0;background:#fafafa;">
+      <img src="../../public/default-profile/female-default.png" width="80" height="80" style="display:block;border-radius:4px;border:1px solid #ddd;" alt="Photo">
+    </td>
+    <td valign="middle" style="padding:14px 18px;">
+      <div style="font-size:17px;font-weight:700;color:#111;">Alexandra Johnson</div>
+      <div style="font-size:11px;color:#999;margin:2px 0 8px;">Senior Product Designer · <strong style="color:#111;">Nexus Studio Co.</strong></div>
+      <div style="margin-bottom:8px;">
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+  <tr>
+    <td style="padding-right:10px;">
+      <a href="https://linkedin.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/linkedin/linkedin-dark.png" width="14" height="14" style="display:block;" alt="LinkedIn">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://x.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/x/x-dark.png" width="14" height="14" style="display:block;" alt="X">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://github.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/discord/discord-dark.png" width="14" height="14" style="display:block;" alt="Discord">
+      </a>
+    </td>
+    <td>
+      <a href="https://instagram.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/instagram/instagram-dark.png" width="14" height="14" style="display:block;" alt="Instagram">
+      </a>
+    </td>
+  </tr>
+</table></div>
+      <div style="border-top:1px solid #eee;padding-top:8px;font-size:11px;color:#666;line-height:18px;">
+        alex@nexusstudio.com &nbsp;|&nbsp; +1 (555) 234-5678<br>San Francisco, CA
+      </div>
+    </td>
+  </tr>
+</table>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-name="full black card b10">
+  <div class="card-meta">
+    <span class="card-id">B10</span>
+    <span class="card-name">Full Black Card</span>
+  </div>
+  <div class="card-body">
+    <div class="sig-wrap">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;background:#111;border-radius:8px;">
+  <tr>
+    <td style="padding:20px 24px;">
+      <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;width:100%;">
+        <tr>
+          <td valign="middle">
+            <img src="../../public/default-profile/male-default.png" width="60" height="60" style="display:block;border-radius:50%;border:2px solid #444;" alt="Photo">
+          </td>
+          <td valign="middle" style="padding-left:16px;">
+            <div style="font-size:17px;font-weight:700;color:#fff;">Alexandra Johnson</div>
+            <div style="font-size:10px;color:#888;text-transform:uppercase;letter-spacing:1px;margin-top:3px;">Senior Product Designer</div>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" style="padding-top:14px;border-top:1px solid #222;margin-top:14px;">
+            <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;width:100%;">
+              <tr>
+                <td valign="middle" style="font-size:11px;color:#aaa;line-height:19px;">
+                  alex@nexusstudio.com<br>+1 (555) 234-5678 · Nexus Studio Co.
+                </td>
+                <td align="right" valign="middle">
+                  
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+  <tr>
+    <td style="padding-right:10px;">
+      <a href="https://linkedin.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/linkedin/linkedin-light.png" width="15" height="15" style="display:block;" alt="LinkedIn">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://x.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/x/x-light.png" width="15" height="15" style="display:block;" alt="X">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://github.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/discord/discord-light.png" width="15" height="15" style="display:block;" alt="Discord">
+      </a>
+    </td>
+    <td>
+      <a href="https://instagram.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/instagram/instagram-light.png" width="15" height="15" style="display:block;" alt="Instagram">
+      </a>
+    </td>
+  </tr>
+</table>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-name="monogram hero b11">
+  <div class="card-meta">
+    <span class="card-id">B11</span>
+    <span class="card-name">Monogram Hero</span>
+  </div>
+  <div class="card-body">
+    <div class="sig-wrap">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;">
+  <tr>
+    <td valign="middle" style="padding-right:16px;border-right:3px solid #111;">
+      <div style="width:60px;height:60px;background:#111;border-radius:50%;text-align:center;line-height:60px;font-size:22px;font-weight:700;color:#fff;font-family:Georgia,serif;">AJ</div>
+    </td>
+    <td valign="middle" style="padding:0 20px;border-right:1px solid #eee;">
+      <div style="font-size:20px;font-weight:700;color:#111;letter-spacing:-0.5px;">Alexandra Johnson</div>
+      <div style="font-size:11px;color:#999;margin:3px 0 10px;">Senior Product Designer · Nexus Studio Co.</div>
+      <div style="font-size:11px;color:#555;">alex@nexusstudio.com<br>+1 (555) 234-5678</div>
+    </td>
+    <td valign="middle" style="padding-left:20px;">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+  <tr><td style="padding-bottom:10px;">
+    <a href="https://linkedin.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/linkedin/linkedin-dark.png" width="16" height="16" style="display:block;" alt="LinkedIn">
+    </a>
+  </td></tr>
+  <tr><td style="padding-bottom:10px;">
+    <a href="https://x.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/x/x-dark.png" width="16" height="16" style="display:block;" alt="X">
+    </a>
+  </td></tr>
+  <tr><td style="padding-bottom:10px;">
+    <a href="https://instagram.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/instagram/instagram-dark.png" width="16" height="16" style="display:block;" alt="Instagram">
+    </a>
+  </td></tr>
+  <tr><td>
+    <a href="https://discord.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/discord/discord-dark.png" width="16" height="16" style="display:block;" alt="Discord">
+    </a>
+  </td></tr>
+</table>
+    </td>
+  </tr>
+</table>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-name="socials above band b12">
+  <div class="card-meta">
+    <span class="card-id">B12</span>
+    <span class="card-name">Socials Above Band</span>
+  </div>
+  <div class="card-body">
+    <div class="sig-wrap">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;max-width:480px;width:480px;">
+  <tr>
+    <td style="background:#111;padding:8px 14px;border-radius:6px 6px 0 0;">
+      <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;width:100%;">
+        <tr>
+          <td style="font-size:12px;font-weight:700;color:#fff;">Alexandra Johnson</td>
+          <td align="right">
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+  <tr>
+    <td style="padding-right:10px;">
+      <a href="https://linkedin.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/linkedin/linkedin-light.png" width="13" height="13" style="display:block;" alt="LinkedIn">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://x.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/x/x-light.png" width="13" height="13" style="display:block;" alt="X">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://github.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/discord/discord-light.png" width="13" height="13" style="display:block;" alt="Discord">
+      </a>
+    </td>
+    <td>
+      <a href="https://instagram.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/instagram/instagram-light.png" width="13" height="13" style="display:block;" alt="Instagram">
+      </a>
+    </td>
+  </tr>
+</table></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td style="border:1px solid #ddd;border-top:none;padding:10px 14px;border-radius:0 0 6px 6px;font-size:11px;color:#555;line-height:19px;">
+      Senior Product Designer · Nexus Studio Co.<br>alex@nexusstudio.com · +1 (555) 234-5678
+    </td>
+  </tr>
+</table>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-name="magazine profile b13">
+  <div class="card-meta">
+    <span class="card-id">B13</span>
+    <span class="card-name">Magazine Profile</span>
+  </div>
+  <div class="card-body">
+    <div class="sig-wrap">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;">
+  <tr>
+    <td valign="top" style="padding-right:18px;border-right:1px solid #eee;">
+      <img src="../../public/default-profile/female-default.png" width="90" height="90" style="display:block;border-radius:6px;" alt="Photo">
+      <div style="margin-top:10px;">
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+  <tr>
+    <td style="padding-right:10px;">
+      <a href="https://linkedin.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/linkedin/linkedin-dark.png" width="14" height="14" style="display:block;" alt="LinkedIn">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://x.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/x/x-dark.png" width="14" height="14" style="display:block;" alt="X">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://github.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/discord/discord-dark.png" width="14" height="14" style="display:block;" alt="Discord">
+      </a>
+    </td>
+    <td>
+      <a href="https://instagram.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/instagram/instagram-dark.png" width="14" height="14" style="display:block;" alt="Instagram">
+      </a>
+    </td>
+  </tr>
+</table></div>
+    </td>
+    <td valign="top" style="padding-left:18px;">
+      <div style="font-size:20px;font-weight:700;color:#111;line-height:1;">Alexandra Johnson</div>
+      <div style="font-size:10px;text-transform:uppercase;letter-spacing:1.5px;color:#bbb;margin:6px 0 14px;">Senior Product Designer</div>
+      <div style="border-left:3px solid #111;padding-left:10px;font-size:11px;color:#555;line-height:20px;">
+        Nexus Studio Co.<br>alex@nexusstudio.com<br>+1 (555) 234-5678<br>nexusstudio.com
+      </div>
+    </td>
+  </tr>
+</table>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-name="split white black b14">
+  <div class="card-meta">
+    <span class="card-id">B14</span>
+    <span class="card-name">Split White Black</span>
+  </div>
+  <div class="card-body">
+    <div class="sig-wrap">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;border-radius:6px;overflow:hidden;border:1px solid #111;">
+  <tr>
+    <td valign="middle" style="padding:16px 20px;width:200px;">
+      <div style="font-size:17px;font-weight:700;color:#111;">Alexandra Johnson</div>
+      <div style="font-size:10px;color:#aaa;text-transform:uppercase;letter-spacing:1px;margin:4px 0 12px;">Senior Product Designer</div>
+      <div style="font-size:11px;color:#555;line-height:18px;">alex@nexusstudio.com<br>+1 (555) 234-5678</div>
+    </td>
+    <td valign="middle" style="background:#111;padding:16px 20px;text-align:center;">
+      <img src="../../public/default-profile/male-default.png" width="60" height="60" style="display:block;border-radius:50%;border:2px solid #444;margin:auto auto 12px;" alt="Photo">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+  <tr>
+    <td style="padding-right:10px;">
+      <a href="https://linkedin.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/linkedin/linkedin-light.png" width="14" height="14" style="display:block;" alt="LinkedIn">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://x.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/x/x-light.png" width="14" height="14" style="display:block;" alt="X">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://github.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/discord/discord-light.png" width="14" height="14" style="display:block;" alt="Discord">
+      </a>
+    </td>
+    <td>
+      <a href="https://instagram.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/instagram/instagram-light.png" width="14" height="14" style="display:block;" alt="Instagram">
+      </a>
+    </td>
+  </tr>
+</table>
+      <div style="margin-top:10px;font-size:10px;color:#666;">Nexus Studio Co.</div>
+    </td>
+  </tr>
+</table>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-name="underline + large socials b15">
+  <div class="card-meta">
+    <span class="card-id">B15</span>
+    <span class="card-name">Underline + Large Socials</span>
+  </div>
+  <div class="card-body">
+    <div class="sig-wrap">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;">
+  <tr>
+    <td>
+      <div style="font-size:22px;font-weight:700;color:#111;border-bottom:3px solid #111;display:inline-block;padding-bottom:4px;">Alexandra Johnson</div>
+      <div style="font-size:11px;color:#888;margin:6px 0 12px;">Senior Product Designer · Nexus Studio Co.</div>
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+  <tr>
+    <td style="padding-right:10px;">
+      <a href="https://linkedin.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/linkedin/linkedin-dark.png" width="22" height="22" style="display:block;" alt="LinkedIn">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://x.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/x/x-dark.png" width="22" height="22" style="display:block;" alt="X">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://github.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/discord/discord-dark.png" width="22" height="22" style="display:block;" alt="Discord">
+      </a>
+    </td>
+    <td>
+      <a href="https://instagram.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/instagram/instagram-dark.png" width="22" height="22" style="display:block;" alt="Instagram">
+      </a>
+    </td>
+  </tr>
+</table>
+      <div style="margin-top:10px;font-size:11px;color:#777;">alex@nexusstudio.com &nbsp;·&nbsp; +1 (555) 234-5678</div>
+    </td>
+  </tr>
+</table>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-name="accent bar full b16">
+  <div class="card-meta">
+    <span class="card-id">B16</span>
+    <span class="card-name">Accent Bar Full</span>
+  </div>
+  <div class="card-body">
+    <div class="sig-wrap">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;border-left:5px solid #111;">
+  <tr>
+    <td valign="top" style="padding:0 0 0 16px;">
+      <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+        <tr>
+          <td valign="middle" style="padding-right:14px;">
+            <img src="../../public/default-profile/female-default.png" width="64" height="64" style="display:block;border-radius:50%;" alt="Photo">
+          </td>
+          <td valign="middle">
+            <div style="font-size:17px;font-weight:700;color:#111;">Alexandra Johnson</div>
+            <div style="font-size:11px;color:#888;margin:2px 0 8px;">Senior Product Designer</div>
+            <div style="font-size:11px;font-weight:700;color:#111;">Nexus Studio Co.</div>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" style="padding-top:12px;border-top:1px solid #eee;">
+            <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;width:100%;">
+              <tr>
+                <td valign="middle" style="font-size:11px;color:#555;">alex@nexusstudio.com &nbsp;·&nbsp; +1 (555) 234-5678</td>
+                <td align="right" valign="middle">
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+  <tr>
+    <td style="padding-right:10px;">
+      <a href="https://linkedin.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/linkedin/linkedin-dark.png" width="15" height="15" style="display:block;" alt="LinkedIn">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://x.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/x/x-dark.png" width="15" height="15" style="display:block;" alt="X">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://github.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/discord/discord-dark.png" width="15" height="15" style="display:block;" alt="Discord">
+      </a>
+    </td>
+    <td>
+      <a href="https://instagram.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/instagram/instagram-dark.png" width="15" height="15" style="display:block;" alt="Instagram">
+      </a>
+    </td>
+  </tr>
+</table></td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-name="tagline + photo right b17">
+  <div class="card-meta">
+    <span class="card-id">B17</span>
+    <span class="card-name">Tagline + Photo Right</span>
+  </div>
+  <div class="card-body">
+    <div class="sig-wrap">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;">
+  <tr>
+    <td valign="middle" style="padding-right:20px;border-right:1px solid #eee;">
+      <div style="font-size:18px;font-weight:700;color:#111;">Alexandra Johnson</div>
+      <div style="font-size:11px;color:#aaa;margin:2px 0 4px;font-style:italic;font-family:Georgia,serif;">"Crafting bold digital experiences."</div>
+      <div style="font-size:10px;color:#888;margin-bottom:10px;">Senior Product Designer · Nexus Studio Co.</div>
+      <div style="margin-bottom:8px;">
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+  <tr>
+    <td style="padding-right:10px;">
+      <a href="https://linkedin.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/linkedin/linkedin-dark.png" width="15" height="15" style="display:block;" alt="LinkedIn">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://x.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/x/x-dark.png" width="15" height="15" style="display:block;" alt="X">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://github.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/discord/discord-dark.png" width="15" height="15" style="display:block;" alt="Discord">
+      </a>
+    </td>
+    <td>
+      <a href="https://instagram.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/instagram/instagram-dark.png" width="15" height="15" style="display:block;" alt="Instagram">
+      </a>
+    </td>
+  </tr>
+</table></div>
+      <div style="font-size:11px;color:#777;">alex@nexusstudio.com · +1 (555) 234-5678</div>
+    </td>
+    <td valign="middle" style="padding-left:20px;">
+      <img src="../../public/default-profile/male-default.png" width="80" height="80" style="display:block;border-radius:6px;border:2px solid #111;" alt="Photo">
+    </td>
+  </tr>
+</table>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-name="compact grid row b18">
+  <div class="card-meta">
+    <span class="card-id">B18</span>
+    <span class="card-name">Compact Grid Row</span>
+  </div>
+  <div class="card-body">
+    <div class="sig-wrap">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;background:#f8f8f8;border-radius:6px;border:1px solid #e0e0e0;">
+  <tr>
+    <td style="padding:14px 16px;">
+      <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;width:100%;">
+        <tr>
+          <td valign="middle" style="padding-right:14px;">
+            <img src="../../public/default-profile/female-default.png" width="50" height="50" style="display:block;border-radius:50%;border:2px solid #ccc;" alt="Photo">
+          </td>
+          <td valign="middle">
+            <div style="font-size:15px;font-weight:700;color:#111;">Alexandra Johnson</div>
+            <div style="font-size:10px;color:#999;margin:1px 0 6px;">Senior Product Designer · Nexus Studio Co.</div>
+            
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+  <tr>
+    <td style="padding-right:10px;">
+      <a href="https://linkedin.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/linkedin/linkedin-dark.png" width="13" height="13" style="display:block;" alt="LinkedIn">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://x.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/x/x-dark.png" width="13" height="13" style="display:block;" alt="X">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://github.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/discord/discord-dark.png" width="13" height="13" style="display:block;" alt="Discord">
+      </a>
+    </td>
+    <td>
+      <a href="https://instagram.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/instagram/instagram-dark.png" width="13" height="13" style="display:block;" alt="Instagram">
+      </a>
+    </td>
+  </tr>
+</table>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" style="padding-top:10px;border-top:1px solid #e0e0e0;font-size:11px;color:#666;">
+            alex@nexusstudio.com &nbsp;·&nbsp; +1 (555) 234-5678 &nbsp;·&nbsp; nexusstudio.com
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-name="two-tone band b19">
+  <div class="card-meta">
+    <span class="card-id">B19</span>
+    <span class="card-name">Two-Tone Band</span>
+  </div>
+  <div class="card-body">
+    <div class="sig-wrap">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;max-width:500px;width:500px;">
+  <tr>
+    <td style="background:#111;padding:12px 18px;">
+      <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;width:100%;">
+        <tr>
+          <td valign="middle">
+            <div style="font-size:16px;font-weight:700;color:#fff;">Alexandra Johnson</div>
+            <div style="font-size:10px;color:#888;margin-top:2px;text-transform:uppercase;letter-spacing:1px;">Senior Product Designer</div>
+          </td>
+          <td align="right" valign="middle">
+            
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+  <tr>
+    <td style="padding-right:10px;">
+      <a href="https://linkedin.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/linkedin/linkedin-light.png" width="14" height="14" style="display:block;" alt="LinkedIn">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://x.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/x/x-light.png" width="14" height="14" style="display:block;" alt="X">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://github.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/discord/discord-light.png" width="14" height="14" style="display:block;" alt="Discord">
+      </a>
+    </td>
+    <td>
+      <a href="https://instagram.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/instagram/instagram-light.png" width="14" height="14" style="display:block;" alt="Instagram">
+      </a>
+    </td>
+  </tr>
+</table>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td style="background:#f5f5f5;padding:10px 18px;">
+      <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;width:100%;">
+        <tr>
+          <td valign="middle">
+            <img src="../../public/default-profile/male-default.png" width="32" height="32" style="display:inline-block;border-radius:50%;vertical-align:middle;margin-right:8px;" alt="Photo">
+            <span style="font-size:11px;color:#555;vertical-align:middle;">Nexus Studio Co.</span>
+          </td>
+          <td align="right" style="font-size:11px;color:#888;">alex@nexusstudio.com · +1 (555) 234-5678</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-name="boxed right photo b20">
+  <div class="card-meta">
+    <span class="card-id">B20</span>
+    <span class="card-name">Boxed Right Photo</span>
+  </div>
+  <div class="card-body">
+    <div class="sig-wrap">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;border:2px solid #111;border-radius:4px;">
+  <tr>
+    <td valign="middle" style="padding:16px 20px;border-right:1px solid #ddd;">
+      <div style="font-size:18px;font-weight:700;color:#111;">Alexandra Johnson</div>
+      <div style="font-size:11px;color:#999;margin:3px 0 12px;">Senior Product Designer · Nexus Studio Co.</div>
+      <div style="font-size:11px;color:#555;line-height:19px;margin-bottom:12px;">alex@nexusstudio.com<br>+1 (555) 234-5678<br>nexusstudio.com</div>
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+  <tr>
+    <td style="padding-right:10px;">
+      <a href="https://linkedin.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/linkedin/linkedin-dark.png" width="15" height="15" style="display:block;" alt="LinkedIn">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://x.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/x/x-dark.png" width="15" height="15" style="display:block;" alt="X">
+      </a>
+    </td>
+    <td style="padding-right:10px;">
+      <a href="https://github.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/discord/discord-dark.png" width="15" height="15" style="display:block;" alt="Discord">
+      </a>
+    </td>
+    <td>
+      <a href="https://instagram.com" target="_blank" rel="noopener">
+        <img src="../../public/logos/instagram/instagram-dark.png" width="15" height="15" style="display:block;" alt="Instagram">
+      </a>
+    </td>
+  </tr>
+</table>
+    </td>
+    <td valign="middle" style="padding:16px 20px;background:#fafafa;text-align:center;">
+      <img src="../../public/default-profile/female-default.png" width="80" height="80" style="display:block;border-radius:50%;border:3px solid #111;margin:auto auto 10px;" alt="Photo">
+      
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+  <tr><td style="padding-bottom:10px;">
+    <a href="https://linkedin.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/linkedin/linkedin-dark.png" width="14" height="14" style="display:block;" alt="LinkedIn">
+    </a>
+  </td></tr>
+  <tr><td style="padding-bottom:10px;">
+    <a href="https://x.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/x/x-dark.png" width="14" height="14" style="display:block;" alt="X">
+    </a>
+  </td></tr>
+  <tr><td style="padding-bottom:10px;">
+    <a href="https://instagram.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/instagram/instagram-dark.png" width="14" height="14" style="display:block;" alt="Instagram">
+    </a>
+  </td></tr>
+  <tr><td>
+    <a href="https://discord.com" target="_blank" rel="noopener">
+      <img src="../../public/logos/discord/discord-dark.png" width="14" height="14" style="display:block;" alt="Discord">
+    </a>
+  </td></tr>
+</table>
+    </td>
+  </tr>
+</table>
+    </div>
+  </div>
+</div>
+  </main>
+
+  <footer class="footer">
+    <span>Email Signature Maker — Bold Library</span>
+    <span>20 unique designs · Real PNG logos · Inline CSS</span>
+  </footer>
+
+  <script>
+    function filterCards(q) {
+      q = q.toLowerCase().trim();
+      document.querySelectorAll('.card').forEach(c => {
+        c.classList.toggle('hidden', q.length > 0 && !c.dataset.name.includes(q));
+      });
+    }
+  </script>
+
+</body>
+</html>

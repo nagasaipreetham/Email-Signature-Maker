@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Founder Email Signatures — Preview</title>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; background: #080808; color: #fff; min-height: 100vh; }
+    .header { padding: 52px 48px 36px; border-bottom: 1px solid #181818; }
+    .header-eyebrow { font-size: 10px; letter-spacing: 4px; text-transform: uppercase; color: #444; margin-bottom: 12px; }
+    .header h1 { font-size: 40px; font-weight: 700; letter-spacing: -1.5px; color: #fff; line-height: 1; }
+    .header-sub { margin-top: 10px; font-size: 13px; color: #444; line-height: 1.5; }
+    .header-sub strong { color: #888; font-weight: 500; }
+    .toolbar { padding: 16px 48px; border-bottom: 1px solid #121212; display: flex; align-items: center; gap: 20px; position: sticky; top: 0; background: rgba(8,8,8,0.96); backdrop-filter: blur(16px); z-index: 20; }
+    .toolbar-count { font-size: 11px; color: #333; white-space: nowrap; }
+    .toolbar-count strong { color: #777; }
+    .search-box { background: #111; border: 1px solid #1e1e1e; border-radius: 8px; padding: 9px 16px; font-size: 12px; color: #ccc; width: 240px; outline: none; transition: border-color 0.2s; }
+    .search-box::placeholder { color: #333; }
+    .search-box:focus { border-color: #444; }
+    .folder-tag { font-size: 10px; color: #444; border: 1px solid #1e1e1e; border-radius: 4px; padding: 4px 10px; letter-spacing: 1px; text-transform: uppercase; margin-left: auto; }
+    .grid { padding: 40px 48px; display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 32px; }
+    .card { background: #0e0e0e; border: 1px solid #181818; border-radius: 12px; overflow: hidden; transition: border-color 0.25s, transform 0.2s; }
+    .card:hover { border-color: #333; transform: translateY(-2px); }
+    .card.hidden { display: none; }
+    .card-meta { padding: 12px 18px; display: flex; align-items: center; gap: 10px; border-bottom: 1px solid #141414; }
+    .card-id { font-size: 9px; font-weight: 700; color: #2e2e2e; font-variant-numeric: tabular-nums; letter-spacing: 0.5px; text-transform: uppercase; }
+    .card-name { font-size: 11px; color: #555; font-weight: 500; }
+    .card-body { background: #fff; padding: 28px 28px; display: flex; justify-content: center; }
+    .sig-wrap { display: inline-block; }
+    .footer { padding: 28px 48px; border-top: 1px solid #101010; display: flex; align-items: center; justify-content: space-between; font-size: 11px; color: #2a2a2a; }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <p class="header-eyebrow">Email Signature Maker</p>
+    <h1>Founder Layouts</h1>
+    <p class="header-sub">
+      <strong>20 designs</strong> &nbsp;·&nbsp;
+      Founder Aesthetics &nbsp;·&nbsp;
+      Table-based · Inline CSS · Email-safe
+    </p>
+  </header>
+  <div class="toolbar">
+    <span class="toolbar-count"><strong>20</strong>&nbsp;layouts</span>
+    <input class="search-box" type="text" placeholder="Search layout name or ID…" oninput="filterCards(this.value)">
+    <span class="folder-tag">layouts / founder</span>
+  </div>
+  <main class="grid" id="grid">
+    <div class="card" data-name="founder classic variant 1 01">
+      <div class="card-meta">
+        <span class="card-id">01</span>
+        <span class="card-name">Founder Classic Variant 1</span>
+      </div>
+      <div class="card-body">
+        <div class="sig-wrap">
+          <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:'-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;max-width:560px;background-color:#f9fafb;border:1px solid #d1d5db;border-radius:0;">
+  <tr>
+    <td valign="middle" style="padding:16px;border-right:1px solid #d1d5db;">
+      <img src="../../public/default-profile/male-default.png" width="80" height="80" style="display:block;border-radius:0;" alt="Avatar">
+    </td>
+    <td valign="middle" style="padding:16px;">
+      <div style="font-size:18px;font-weight:bold;color:#1f2937;">Alexandra Johnson</div>
+      <div style="font-size:12px;color:#2563eb;margin-top:4px;">Senior Product Designer &bull; Nexus Studio Co.</div>
+      <div style="margin-top:10px;font-size:11px;color:#1f2937;opacity:0.8;">
+        alex@nexusstudio.com &nbsp;|&nbsp; +1 (555) 234-5678
+      </div>
+      <div style="margin-top:10px;">
+        <table cellpadding="0" cellspacing="0" border="0">
+          <tr>
+            <td style="padding-right:8px;"><a href="https://nexusstudio.com"><img src="../../public/logos/linkedin/linkedin-dark.png" width="16" height="16" style="display:block;"></a></td>
+            <td style="padding-right:8px;"><a href="https://nexusstudio.com"><img src="../../public/logos/x/x-dark.png" width="16" height="16" style="display:block;"></a></td>
+            <td><a href="https://nexusstudio.com"><img src="../../public/logos/instagram/instagram-dark.png" width="16" height="16" style="display:block;"></a></td>
+          </tr>
+        </table>
+      </div>
+    </td>
+  </tr>
+</table>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-name="founder banner top variant 1 02">
+      <div class="card-meta">
+        <span class="card-id">02</span>
+        <span class="card-name">Founder Banner Top Variant 1</span>
+      </div>
+      <div class="card-body">
+        <div class="sig-wrap">
+          <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:'-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;max-width:540px;background-color:#f3f4f6;border:1px solid #9ca3af;border-radius:0;">
+  <tr>
+    <td style="background-color:#3b82f6;padding:12px 20px;text-align:center;">
+      <div style="font-size:16px;font-weight:bold;color:#f3f4f6;">Alexandra Johnson</div>
+      <div style="font-size:11px;color:#f3f4f6;opacity:0.9;margin-top:2px;">Senior Product Designer</div>
+    </td>
+  </tr>
+  <tr>
+    <td style="padding:16px;text-align:center;">
+      <div style="font-size:12px;color:#111827;margin-bottom:8px;">Nexus Studio Co.</div>
+      <div style="font-size:11px;color:#111827;opacity:0.8;margin-bottom:12px;">alex@nexusstudio.com &bull; +1 (555) 234-5678 &bull; <a href="https://nexusstudio.com" style="color:#3b82f6;text-decoration:none;">https://nexusstudio.com</a></div>
+      <table cellpadding="0" cellspacing="0" border="0" align="center">
+        <tr>
+          <td style="padding-right:12px;"><a href="https://nexusstudio.com"><img src="../../public/logos/linkedin/linkedin-dark.png" width="14" height="14" style="display:block;"></a></td>
+          <td style="padding-right:12px;"><a href="https://nexusstudio.com"><img src="../../public/logos/x/x-dark.png" width="14" height="14" style="display:block;"></a></td>
+          <td><a href="https://nexusstudio.com"><img src="../../public/logos/discord/discord-dark.png" width="14" height="14" style="display:block;"></a></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-name="founder two column line variant 1 03">
+      <div class="card-meta">
+        <span class="card-id">03</span>
+        <span class="card-name">Founder Two Column Line Variant 1</span>
+      </div>
+      <div class="card-body">
+        <div class="sig-wrap">
+          <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:'-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;max-width:560px;background-color:#ffffff;">
+  <tr>
+    <td valign="top" style="padding:16px 16px 16px 0; border-right:1px solid #0f172a;">
+      <div style="font-size:20px;font-weight:bold;color:#0f172a;">Alexandra Johnson</div>
+      <div style="font-size:12px;color:#0f172a;opacity:0.7;margin-top:4px;">Senior Product Designer</div>
+      <div style="font-size:11px;color:#0f172a;margin-top:2px;">Nexus Studio Co.</div>
+    </td>
+    <td valign="top" style="padding:16px 0 16px 16px; font-size:11px; color:#0f172a; line-height:1.6;">
+      <div>alex@nexusstudio.com</div>
+      <div>+1 (555) 234-5678</div>
+      <div><a href="https://nexusstudio.com" style="color:#0f172a;text-decoration:none;">https://nexusstudio.com</a></div>
+      <div style="margin-top:8px;">
+        <a href="https://nexusstudio.com" style="text-decoration:none;margin-right:6px;"><img src="../../public/logos/linkedin/linkedin-dark.png" width="12" height="12" style="display:inline-block;vertical-align:middle;"></a>
+        <a href="https://nexusstudio.com" style="text-decoration:none;"><img src="../../public/logos/x/x-dark.png" width="12" height="12" style="display:inline-block;vertical-align:middle;"></a>
+      </div>
+    </td>
+  </tr>
+</table>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-name="founder stacked variant 1 04">
+      <div class="card-meta">
+        <span class="card-id">04</span>
+        <span class="card-name">Founder Stacked Variant 1</span>
+      </div>
+      <div class="card-body">
+        <div class="sig-wrap">
+          <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:'-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;max-width:500px;background-color:#f8fafc; border-top:1px solid #0ea5e9;">
+  <tr>
+    <td style="padding:16px 0;">
+      <div style="font-size:16px;font-weight:bold;color:#334155;">Alexandra Johnson</div>
+      <div style="font-size:11px;color:#334155;opacity:0.7;margin-top:2px;">Senior Product Designer at <strong style="color:#0ea5e9;">Nexus Studio Co.</strong></div>
+      <div style="margin-top:8px;font-size:11px;color:#334155;">
+        alex@nexusstudio.com &nbsp;|&nbsp; +1 (555) 234-5678
+      </div>
+    </td>
+  </tr>
+</table>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-name="founder right avatar block variant 1 05">
+      <div class="card-meta">
+        <span class="card-id">05</span>
+        <span class="card-name">Founder Right Avatar Block Variant 1</span>
+      </div>
+      <div class="card-body">
+        <div class="sig-wrap">
+          <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:'-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;max-width:560px;background-color:#ffffff; border:1px solid #e5e7eb; border-radius:0;">
+  <tr>
+    <td valign="middle" style="padding:16px;">
+      <div style="font-size:18px;font-weight:bold;color:#111827;">Alexandra Johnson</div>
+      <div style="font-size:12px;color:#4f46e5;margin-bottom:12px;">Senior Product Designer</div>
+      <div style="font-size:11px;color:#111827;line-height:1.5;">
+        alex@nexusstudio.com<br>+1 (555) 234-5678<br><a href="https://nexusstudio.com" style="color:#111827;text-decoration:underline;">https://nexusstudio.com</a>
+      </div>
+    </td>
+    <td valign="middle" style="padding:16px; background-color:#e5e7eb; text-align:center;">
+      <img src="../../public/default-profile/male-default.png" width="64" height="64" style="display:block;margin:0 auto;border-radius:0; border:2px solid #4f46e5;" alt="Avatar">
+      <div style="margin-top:8px;">
+        <a href="https://nexusstudio.com" style="text-decoration:none;"><img src="../../public/logos/linkedin/linkedin-dark.png" width="14" height="14" style="display:inline-block;"></a>
+      </div>
+    </td>
+  </tr>
+</table>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-name="founder classic variant 2 06">
+      <div class="card-meta">
+        <span class="card-id">06</span>
+        <span class="card-name">Founder Classic Variant 2</span>
+      </div>
+      <div class="card-body">
+        <div class="sig-wrap">
+          <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:'-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;max-width:560px;background-color:#f9fafb;border:1px solid #d1d5db;border-radius:0;">
+  <tr>
+    <td valign="middle" style="padding:16px;border-right:1px solid #d1d5db;">
+      <img src="../../public/default-profile/male-default.png" width="80" height="80" style="display:block;border-radius:0;" alt="Avatar">
+    </td>
+    <td valign="middle" style="padding:16px;">
+      <div style="font-size:18px;font-weight:bold;color:#1f2937;">Alexandra Johnson</div>
+      <div style="font-size:12px;color:#2563eb;margin-top:4px;">Senior Product Designer &bull; Nexus Studio Co.</div>
+      <div style="margin-top:10px;font-size:11px;color:#1f2937;opacity:0.8;">
+        alex@nexusstudio.com &nbsp;|&nbsp; +1 (555) 234-5678
+      </div>
+      <div style="margin-top:10px;">
+        <table cellpadding="0" cellspacing="0" border="0">
+          <tr>
+            <td style="padding-right:8px;"><a href="https://nexusstudio.com"><img src="../../public/logos/linkedin/linkedin-dark.png" width="16" height="16" style="display:block;"></a></td>
+            <td style="padding-right:8px;"><a href="https://nexusstudio.com"><img src="../../public/logos/x/x-dark.png" width="16" height="16" style="display:block;"></a></td>
+            <td><a href="https://nexusstudio.com"><img src="../../public/logos/instagram/instagram-dark.png" width="16" height="16" style="display:block;"></a></td>
+          </tr>
+        </table>
+      </div>
+    </td>
+  </tr>
+</table>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-name="founder banner top variant 2 07">
+      <div class="card-meta">
+        <span class="card-id">07</span>
+        <span class="card-name">Founder Banner Top Variant 2</span>
+      </div>
+      <div class="card-body">
+        <div class="sig-wrap">
+          <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:'-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;max-width:540px;background-color:#f3f4f6;border:1px solid #9ca3af;border-radius:0;">
+  <tr>
+    <td style="background-color:#3b82f6;padding:12px 20px;text-align:center;">
+      <div style="font-size:16px;font-weight:bold;color:#f3f4f6;">Alexandra Johnson</div>
+      <div style="font-size:11px;color:#f3f4f6;opacity:0.9;margin-top:2px;">Senior Product Designer</div>
+    </td>
+  </tr>
+  <tr>
+    <td style="padding:16px;text-align:center;">
+      <div style="font-size:12px;color:#111827;margin-bottom:8px;">Nexus Studio Co.</div>
+      <div style="font-size:11px;color:#111827;opacity:0.8;margin-bottom:12px;">alex@nexusstudio.com &bull; +1 (555) 234-5678 &bull; <a href="https://nexusstudio.com" style="color:#3b82f6;text-decoration:none;">https://nexusstudio.com</a></div>
+      <table cellpadding="0" cellspacing="0" border="0" align="center">
+        <tr>
+          <td style="padding-right:12px;"><a href="https://nexusstudio.com"><img src="../../public/logos/linkedin/linkedin-dark.png" width="14" height="14" style="display:block;"></a></td>
+          <td style="padding-right:12px;"><a href="https://nexusstudio.com"><img src="../../public/logos/x/x-dark.png" width="14" height="14" style="display:block;"></a></td>
+          <td><a href="https://nexusstudio.com"><img src="../../public/logos/discord/discord-dark.png" width="14" height="14" style="display:block;"></a></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-name="founder two column line variant 2 08">
+      <div class="card-meta">
+        <span class="card-id">08</span>
+        <span class="card-name">Founder Two Column Line Variant 2</span>
+      </div>
+      <div class="card-body">
+        <div class="sig-wrap">
+          <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:'-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;max-width:560px;background-color:#ffffff;">
+  <tr>
+    <td valign="top" style="padding:16px 16px 16px 0; border-right:1px solid #0f172a;">
+      <div style="font-size:20px;font-weight:bold;color:#0f172a;">Alexandra Johnson</div>
+      <div style="font-size:12px;color:#0f172a;opacity:0.7;margin-top:4px;">Senior Product Designer</div>
+      <div style="font-size:11px;color:#0f172a;margin-top:2px;">Nexus Studio Co.</div>
+    </td>
+    <td valign="top" style="padding:16px 0 16px 16px; font-size:11px; color:#0f172a; line-height:1.6;">
+      <div>alex@nexusstudio.com</div>
+      <div>+1 (555) 234-5678</div>
+      <div><a href="https://nexusstudio.com" style="color:#0f172a;text-decoration:none;">https://nexusstudio.com</a></div>
+      <div style="margin-top:8px;">
+        <a href="https://nexusstudio.com" style="text-decoration:none;margin-right:6px;"><img src="../../public/logos/linkedin/linkedin-dark.png" width="12" height="12" style="display:inline-block;vertical-align:middle;"></a>
+        <a href="https://nexusstudio.com" style="text-decoration:none;"><img src="../../public/logos/x/x-dark.png" width="12" height="12" style="display:inline-block;vertical-align:middle;"></a>
+      </div>
+    </td>
+  </tr>
+</table>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-name="founder stacked variant 2 09">
+      <div class="card-meta">
+        <span class="card-id">09</span>
+        <span class="card-name">Founder Stacked Variant 2</span>
+      </div>
+      <div class="card-body">
+        <div class="sig-wrap">
+          <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:'-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;max-width:500px;background-color:#f8fafc; border-top:1px solid #0ea5e9;">
+  <tr>
+    <td style="padding:16px 0;">
+      <div style="font-size:16px;font-weight:bold;color:#334155;">Alexandra Johnson</div>
+      <div style="font-size:11px;color:#334155;opacity:0.7;margin-top:2px;">Senior Product Designer at <strong style="color:#0ea5e9;">Nexus Studio Co.</strong></div>
+      <div style="margin-top:8px;font-size:11px;color:#334155;">
+        alex@nexusstudio.com &nbsp;|&nbsp; +1 (555) 234-5678
+      </div>
+    </td>
+  </tr>
+</table>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-name="founder right avatar block variant 2 10">
+      <div class="card-meta">
+        <span class="card-id">10</span>
+        <span class="card-name">Founder Right Avatar Block Variant 2</span>
+      </div>
+      <div class="card-body">
+        <div class="sig-wrap">
+          <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:'-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;max-width:560px;background-color:#ffffff; border:1px solid #e5e7eb; border-radius:0;">
+  <tr>
+    <td valign="middle" style="padding:16px;">
+      <div style="font-size:18px;font-weight:bold;color:#111827;">Alexandra Johnson</div>
+      <div style="font-size:12px;color:#4f46e5;margin-bottom:12px;">Senior Product Designer</div>
+      <div style="font-size:11px;color:#111827;line-height:1.5;">
+        alex@nexusstudio.com<br>+1 (555) 234-5678<br><a href="https://nexusstudio.com" style="color:#111827;text-decoration:underline;">https://nexusstudio.com</a>
+      </div>
+    </td>
+    <td valign="middle" style="padding:16px; background-color:#e5e7eb; text-align:center;">
+      <img src="../../public/default-profile/male-default.png" width="64" height="64" style="display:block;margin:0 auto;border-radius:0; border:2px solid #4f46e5;" alt="Avatar">
+      <div style="margin-top:8px;">
+        <a href="https://nexusstudio.com" style="text-decoration:none;"><img src="../../public/logos/linkedin/linkedin-dark.png" width="14" height="14" style="display:inline-block;"></a>
+      </div>
+    </td>
+  </tr>
+</table>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-name="founder classic variant 3 11">
+      <div class="card-meta">
+        <span class="card-id">11</span>
+        <span class="card-name">Founder Classic Variant 3</span>
+      </div>
+      <div class="card-body">
+        <div class="sig-wrap">
+          <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:'-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;max-width:560px;background-color:#f9fafb;border:1px solid #d1d5db;border-radius:0;">
+  <tr>
+    <td valign="middle" style="padding:16px;border-right:1px solid #d1d5db;">
+      <img src="../../public/default-profile/male-default.png" width="80" height="80" style="display:block;border-radius:0;" alt="Avatar">
+    </td>
+    <td valign="middle" style="padding:16px;">
+      <div style="font-size:18px;font-weight:bold;color:#1f2937;">Alexandra Johnson</div>
+      <div style="font-size:12px;color:#2563eb;margin-top:4px;">Senior Product Designer &bull; Nexus Studio Co.</div>
+      <div style="margin-top:10px;font-size:11px;color:#1f2937;opacity:0.8;">
+        alex@nexusstudio.com &nbsp;|&nbsp; +1 (555) 234-5678
+      </div>
+      <div style="margin-top:10px;">
+        <table cellpadding="0" cellspacing="0" border="0">
+          <tr>
+            <td style="padding-right:8px;"><a href="https://nexusstudio.com"><img src="../../public/logos/linkedin/linkedin-dark.png" width="16" height="16" style="display:block;"></a></td>
+            <td style="padding-right:8px;"><a href="https://nexusstudio.com"><img src="../../public/logos/x/x-dark.png" width="16" height="16" style="display:block;"></a></td>
+            <td><a href="https://nexusstudio.com"><img src="../../public/logos/instagram/instagram-dark.png" width="16" height="16" style="display:block;"></a></td>
+          </tr>
+        </table>
+      </div>
+    </td>
+  </tr>
+</table>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-name="founder banner top variant 3 12">
+      <div class="card-meta">
+        <span class="card-id">12</span>
+        <span class="card-name">Founder Banner Top Variant 3</span>
+      </div>
+      <div class="card-body">
+        <div class="sig-wrap">
+          <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:'-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;max-width:540px;background-color:#f3f4f6;border:1px solid #9ca3af;border-radius:0;">
+  <tr>
+    <td style="background-color:#3b82f6;padding:12px 20px;text-align:center;">
+      <div style="font-size:16px;font-weight:bold;color:#f3f4f6;">Alexandra Johnson</div>
+      <div style="font-size:11px;color:#f3f4f6;opacity:0.9;margin-top:2px;">Senior Product Designer</div>
+    </td>
+  </tr>
+  <tr>
+    <td style="padding:16px;text-align:center;">
+      <div style="font-size:12px;color:#111827;margin-bottom:8px;">Nexus Studio Co.</div>
+      <div style="font-size:11px;color:#111827;opacity:0.8;margin-bottom:12px;">alex@nexusstudio.com &bull; +1 (555) 234-5678 &bull; <a href="https://nexusstudio.com" style="color:#3b82f6;text-decoration:none;">https://nexusstudio.com</a></div>
+      <table cellpadding="0" cellspacing="0" border="0" align="center">
+        <tr>
+          <td style="padding-right:12px;"><a href="https://nexusstudio.com"><img src="../../public/logos/linkedin/linkedin-dark.png" width="14" height="14" style="display:block;"></a></td>
+          <td style="padding-right:12px;"><a href="https://nexusstudio.com"><img src="../../public/logos/x/x-dark.png" width="14" height="14" style="display:block;"></a></td>
+          <td><a href="https://nexusstudio.com"><img src="../../public/logos/discord/discord-dark.png" width="14" height="14" style="display:block;"></a></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-name="founder two column line variant 3 13">
+      <div class="card-meta">
+        <span class="card-id">13</span>
+        <span class="card-name">Founder Two Column Line Variant 3</span>
+      </div>
+      <div class="card-body">
+        <div class="sig-wrap">
+          <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:'-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;max-width:560px;background-color:#ffffff;">
+  <tr>
+    <td valign="top" style="padding:16px 16px 16px 0; border-right:1px solid #0f172a;">
+      <div style="font-size:20px;font-weight:bold;color:#0f172a;">Alexandra Johnson</div>
+      <div style="font-size:12px;color:#0f172a;opacity:0.7;margin-top:4px;">Senior Product Designer</div>
+      <div style="font-size:11px;color:#0f172a;margin-top:2px;">Nexus Studio Co.</div>
+    </td>
+    <td valign="top" style="padding:16px 0 16px 16px; font-size:11px; color:#0f172a; line-height:1.6;">
+      <div>alex@nexusstudio.com</div>
+      <div>+1 (555) 234-5678</div>
+      <div><a href="https://nexusstudio.com" style="color:#0f172a;text-decoration:none;">https://nexusstudio.com</a></div>
+      <div style="margin-top:8px;">
+        <a href="https://nexusstudio.com" style="text-decoration:none;margin-right:6px;"><img src="../../public/logos/linkedin/linkedin-dark.png" width="12" height="12" style="display:inline-block;vertical-align:middle;"></a>
+        <a href="https://nexusstudio.com" style="text-decoration:none;"><img src="../../public/logos/x/x-dark.png" width="12" height="12" style="display:inline-block;vertical-align:middle;"></a>
+      </div>
+    </td>
+  </tr>
+</table>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-name="founder stacked variant 3 14">
+      <div class="card-meta">
+        <span class="card-id">14</span>
+        <span class="card-name">Founder Stacked Variant 3</span>
+      </div>
+      <div class="card-body">
+        <div class="sig-wrap">
+          <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:'-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;max-width:500px;background-color:#f8fafc; border-top:1px solid #0ea5e9;">
+  <tr>
+    <td style="padding:16px 0;">
+      <div style="font-size:16px;font-weight:bold;color:#334155;">Alexandra Johnson</div>
+      <div style="font-size:11px;color:#334155;opacity:0.7;margin-top:2px;">Senior Product Designer at <strong style="color:#0ea5e9;">Nexus Studio Co.</strong></div>
+      <div style="margin-top:8px;font-size:11px;color:#334155;">
+        alex@nexusstudio.com &nbsp;|&nbsp; +1 (555) 234-5678
+      </div>
+    </td>
+  </tr>
+</table>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-name="founder right avatar block variant 3 15">
+      <div class="card-meta">
+        <span class="card-id">15</span>
+        <span class="card-name">Founder Right Avatar Block Variant 3</span>
+      </div>
+      <div class="card-body">
+        <div class="sig-wrap">
+          <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:'-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;max-width:560px;background-color:#ffffff; border:1px solid #e5e7eb; border-radius:0;">
+  <tr>
+    <td valign="middle" style="padding:16px;">
+      <div style="font-size:18px;font-weight:bold;color:#111827;">Alexandra Johnson</div>
+      <div style="font-size:12px;color:#4f46e5;margin-bottom:12px;">Senior Product Designer</div>
+      <div style="font-size:11px;color:#111827;line-height:1.5;">
+        alex@nexusstudio.com<br>+1 (555) 234-5678<br><a href="https://nexusstudio.com" style="color:#111827;text-decoration:underline;">https://nexusstudio.com</a>
+      </div>
+    </td>
+    <td valign="middle" style="padding:16px; background-color:#e5e7eb; text-align:center;">
+      <img src="../../public/default-profile/male-default.png" width="64" height="64" style="display:block;margin:0 auto;border-radius:0; border:2px solid #4f46e5;" alt="Avatar">
+      <div style="margin-top:8px;">
+        <a href="https://nexusstudio.com" style="text-decoration:none;"><img src="../../public/logos/linkedin/linkedin-dark.png" width="14" height="14" style="display:inline-block;"></a>
+      </div>
+    </td>
+  </tr>
+</table>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-name="founder classic variant 4 16">
+      <div class="card-meta">
+        <span class="card-id">16</span>
+        <span class="card-name">Founder Classic Variant 4</span>
+      </div>
+      <div class="card-body">
+        <div class="sig-wrap">
+          <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:'-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;max-width:560px;background-color:#f9fafb;border:1px solid #d1d5db;border-radius:0;">
+  <tr>
+    <td valign="middle" style="padding:16px;border-right:1px solid #d1d5db;">
+      <img src="../../public/default-profile/male-default.png" width="80" height="80" style="display:block;border-radius:0;" alt="Avatar">
+    </td>
+    <td valign="middle" style="padding:16px;">
+      <div style="font-size:18px;font-weight:bold;color:#1f2937;">Alexandra Johnson</div>
+      <div style="font-size:12px;color:#2563eb;margin-top:4px;">Senior Product Designer &bull; Nexus Studio Co.</div>
+      <div style="margin-top:10px;font-size:11px;color:#1f2937;opacity:0.8;">
+        alex@nexusstudio.com &nbsp;|&nbsp; +1 (555) 234-5678
+      </div>
+      <div style="margin-top:10px;">
+        <table cellpadding="0" cellspacing="0" border="0">
+          <tr>
+            <td style="padding-right:8px;"><a href="https://nexusstudio.com"><img src="../../public/logos/linkedin/linkedin-dark.png" width="16" height="16" style="display:block;"></a></td>
+            <td style="padding-right:8px;"><a href="https://nexusstudio.com"><img src="../../public/logos/x/x-dark.png" width="16" height="16" style="display:block;"></a></td>
+            <td><a href="https://nexusstudio.com"><img src="../../public/logos/instagram/instagram-dark.png" width="16" height="16" style="display:block;"></a></td>
+          </tr>
+        </table>
+      </div>
+    </td>
+  </tr>
+</table>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-name="founder banner top variant 4 17">
+      <div class="card-meta">
+        <span class="card-id">17</span>
+        <span class="card-name">Founder Banner Top Variant 4</span>
+      </div>
+      <div class="card-body">
+        <div class="sig-wrap">
+          <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:'-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;max-width:540px;background-color:#f3f4f6;border:1px solid #9ca3af;border-radius:0;">
+  <tr>
+    <td style="background-color:#3b82f6;padding:12px 20px;text-align:center;">
+      <div style="font-size:16px;font-weight:bold;color:#f3f4f6;">Alexandra Johnson</div>
+      <div style="font-size:11px;color:#f3f4f6;opacity:0.9;margin-top:2px;">Senior Product Designer</div>
+    </td>
+  </tr>
+  <tr>
+    <td style="padding:16px;text-align:center;">
+      <div style="font-size:12px;color:#111827;margin-bottom:8px;">Nexus Studio Co.</div>
+      <div style="font-size:11px;color:#111827;opacity:0.8;margin-bottom:12px;">alex@nexusstudio.com &bull; +1 (555) 234-5678 &bull; <a href="https://nexusstudio.com" style="color:#3b82f6;text-decoration:none;">https://nexusstudio.com</a></div>
+      <table cellpadding="0" cellspacing="0" border="0" align="center">
+        <tr>
+          <td style="padding-right:12px;"><a href="https://nexusstudio.com"><img src="../../public/logos/linkedin/linkedin-dark.png" width="14" height="14" style="display:block;"></a></td>
+          <td style="padding-right:12px;"><a href="https://nexusstudio.com"><img src="../../public/logos/x/x-dark.png" width="14" height="14" style="display:block;"></a></td>
+          <td><a href="https://nexusstudio.com"><img src="../../public/logos/discord/discord-dark.png" width="14" height="14" style="display:block;"></a></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-name="founder two column line variant 4 18">
+      <div class="card-meta">
+        <span class="card-id">18</span>
+        <span class="card-name">Founder Two Column Line Variant 4</span>
+      </div>
+      <div class="card-body">
+        <div class="sig-wrap">
+          <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:'-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;max-width:560px;background-color:#ffffff;">
+  <tr>
+    <td valign="top" style="padding:16px 16px 16px 0; border-right:1px solid #0f172a;">
+      <div style="font-size:20px;font-weight:bold;color:#0f172a;">Alexandra Johnson</div>
+      <div style="font-size:12px;color:#0f172a;opacity:0.7;margin-top:4px;">Senior Product Designer</div>
+      <div style="font-size:11px;color:#0f172a;margin-top:2px;">Nexus Studio Co.</div>
+    </td>
+    <td valign="top" style="padding:16px 0 16px 16px; font-size:11px; color:#0f172a; line-height:1.6;">
+      <div>alex@nexusstudio.com</div>
+      <div>+1 (555) 234-5678</div>
+      <div><a href="https://nexusstudio.com" style="color:#0f172a;text-decoration:none;">https://nexusstudio.com</a></div>
+      <div style="margin-top:8px;">
+        <a href="https://nexusstudio.com" style="text-decoration:none;margin-right:6px;"><img src="../../public/logos/linkedin/linkedin-dark.png" width="12" height="12" style="display:inline-block;vertical-align:middle;"></a>
+        <a href="https://nexusstudio.com" style="text-decoration:none;"><img src="../../public/logos/x/x-dark.png" width="12" height="12" style="display:inline-block;vertical-align:middle;"></a>
+      </div>
+    </td>
+  </tr>
+</table>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-name="founder stacked variant 4 19">
+      <div class="card-meta">
+        <span class="card-id">19</span>
+        <span class="card-name">Founder Stacked Variant 4</span>
+      </div>
+      <div class="card-body">
+        <div class="sig-wrap">
+          <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:'-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;max-width:500px;background-color:#f8fafc; border-top:1px solid #0ea5e9;">
+  <tr>
+    <td style="padding:16px 0;">
+      <div style="font-size:16px;font-weight:bold;color:#334155;">Alexandra Johnson</div>
+      <div style="font-size:11px;color:#334155;opacity:0.7;margin-top:2px;">Senior Product Designer at <strong style="color:#0ea5e9;">Nexus Studio Co.</strong></div>
+      <div style="margin-top:8px;font-size:11px;color:#334155;">
+        alex@nexusstudio.com &nbsp;|&nbsp; +1 (555) 234-5678
+      </div>
+    </td>
+  </tr>
+</table>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-name="founder right avatar block variant 4 20">
+      <div class="card-meta">
+        <span class="card-id">20</span>
+        <span class="card-name">Founder Right Avatar Block Variant 4</span>
+      </div>
+      <div class="card-body">
+        <div class="sig-wrap">
+          <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:'-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;max-width:560px;background-color:#ffffff; border:1px solid #e5e7eb; border-radius:0;">
+  <tr>
+    <td valign="middle" style="padding:16px;">
+      <div style="font-size:18px;font-weight:bold;color:#111827;">Alexandra Johnson</div>
+      <div style="font-size:12px;color:#4f46e5;margin-bottom:12px;">Senior Product Designer</div>
+      <div style="font-size:11px;color:#111827;line-height:1.5;">
+        alex@nexusstudio.com<br>+1 (555) 234-5678<br><a href="https://nexusstudio.com" style="color:#111827;text-decoration:underline;">https://nexusstudio.com</a>
+      </div>
+    </td>
+    <td valign="middle" style="padding:16px; background-color:#e5e7eb; text-align:center;">
+      <img src="../../public/default-profile/male-default.png" width="64" height="64" style="display:block;margin:0 auto;border-radius:0; border:2px solid #4f46e5;" alt="Avatar">
+      <div style="margin-top:8px;">
+        <a href="https://nexusstudio.com" style="text-decoration:none;"><img src="../../public/logos/linkedin/linkedin-dark.png" width="14" height="14" style="display:inline-block;"></a>
+      </div>
+    </td>
+  </tr>
+</table>
+        </div>
+      </div>
+    </div>
+
+  </main>
+  <footer class="footer">
+    <span>Email Signature Maker — Founder Library</span>
+    <span>20 unique designs · PNG-only · Inline CSS</span>
+  </footer>
+  <script>
+    function filterCards(q) {
+      q = q.toLowerCase().trim();
+      document.querySelectorAll('.card').forEach(c => {
+        c.classList.toggle('hidden', q.length > 0 && !c.dataset.name.includes(q));
+      });
+    }
+  </script>
+</body>
+</html>
